@@ -12,9 +12,9 @@ Hiding keeps shells, jobs, tabs, panes and scrollback. Closing the window hides 
 
 Runtime: a COSMIC Wayland session with layer-shell and data-control clipboard support, working graphics drivers and terminal fonts. There is no X11 fallback. No Python process or external clipboard command is needed at runtime.
 
-The applet and backend lockfiles track libcosmic `95236a9`; keep both checked-in lockfiles when rebuilding. The backend needs the desktop session's `WAYLAND_DISPLAY` and deliberately reconnects there instead of using the panel's private `WAYLAND_SOCKET`. After upgrading, follow the backend restart procedure below once its shell jobs are finished; replacing executables alone does not update running processes.
+The applet and backend target **COSMIC Epoch 1.12.0**, with libcosmic pinned to `be7937d5c2495d002311709d0e68c3f8f845265a`; keep both checked-in lockfiles when rebuilding. The backend needs the desktop session's `WAYLAND_DISPLAY` and deliberately reconnects there instead of using the panel's private `WAYLAND_SOCKET`. After upgrading, follow the backend restart procedure below once its shell jobs are finished; replacing executables alone does not update running processes.
 
-Build/install: current stable Rust from [rustup](https://rustup.rs), `just`, Bash, GNU coreutils/findutils, Git and the native development packages below. Distribution Rust packages can be too old. These are package examples, not a claim that all distributions were tested.
+Build/install: Rust **1.95 or newer** from [rustup](https://rustup.rs), `just`, Bash, GNU coreutils/findutils, Git and the native development packages below. The backend's file chooser uses COSMIC Files Epoch 1.12.0, locked to `f120c0cc6f994b577e88943f7cd98dd561561400`, which requires Rust 1.95. Distribution Rust packages can be too old. These are package examples, not a claim that all distributions were tested.
 
 Fedora:
 
